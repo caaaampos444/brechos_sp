@@ -14,19 +14,11 @@
 </div>
 
 <header class="header">
-    <!--<div class="logo-area">
-        <div class="logo">BRECHÓS <strong>SP</strong></div>
-        <div class="tagline">moda, cultura e boas histórias</div>
-    </div>
-
-    <div class="header-photo">
-        <div class="city-silhouette">SÃO PAULO</div>
-    </div>-->
     <img src="img/brechos_de_sp.gif" alt="Brechós SP">
 </header>
 
 <nav class="main-nav">
-    <a class="active" href="#">⌂ Início</a>
+    <a class="active" href="index.html">⌂ Início</a>
     <a href="mapa.html">Mapa</a>
     <a href="historias.html">Histórias</a>
 </nav>
@@ -38,9 +30,158 @@
 
 <main class="layout">
 
-    <aside class="left-column"></aside>
+    <aside class="left-column">
+        <!-- Janela 1: Ícones de Área de Trabalho -->
+        <div class="box desktop-box">
+            <h2>★ Desktop</h2>
+            <div class="desktop-grid">
+                <div class="desktop-icon">
+                    <span class="icon-tile tile-blue">♻️</span>
+                    <span>Reutilizar</span>
+                </div>
+                <div class="desktop-icon">
+                    <span class="icon-tile tile-yellow">📁</span>
+                    <span>Achados</span>
+                </div>
+                <div class="desktop-icon">
+                    <span class="icon-tile tile-magenta">🏷️</span>
+                    <span>Etiquetas</span>
+                </div>
+                <div class="desktop-icon">
+                    <span class="icon-tile tile-green">✨</span>
+                    <span>Estilo SP</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Janela 2: Alerta clássico Windows 98 -->
+        <div class="box alert-box">
+            <h2>★ Aviso</h2>
+            <div class="win-alert">
+                <div class="win-alert-body">
+                    <span class="win-alert-icon" aria-hidden="true">⚠</span>
+                    <p><strong>Atenção:</strong> este site pode causar vontade imediata de garimpar.</p>
+                </div>
+                <div class="win-alert-actions">
+                    <button type="button">OK</button>
+                    <button type="button">Cancelar</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Janela 3: Mini Player estilo Winamp -->
+        <div class="box player-box">
+            <h2>★ Rádio Brechó</h2>
+            <div class="winamp-panel">
+                <div class="winamp-screen">
+                    <span class="winamp-led">▶ 128 KBPS • STEREO</span>
+                    <div class="winamp-track">♪ 01. Garimpo_na_Augusta_2006.mp3</div>
+                    <div class="winamp-bar"><span></span></div>
+                </div>
+                <div class="winamp-buttons" aria-hidden="true">
+                    <span>⏮</span>
+                    <span>▶</span>
+                    <span>⏸</span>
+                    <span>⏹</span>
+                    <span>⏭</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Janela 4: Contador de visitas + selinhos 88x31 -->
+        <div class="box stats-box">
+            <h2>★ Visitantes</h2>
+            <div class="counter-panel">
+                <span class="counter-label">Você é o visitante nº</span>
+                <div class="led-counter">002006</div>
+                <div class="online-pill">● 14 garimpeiros online</div>
+                <div class="mini-badges" aria-hidden="true">
+                    <span class="badge-88 badge-blue">HTML 4.0</span>
+                    <span class="badge-88 badge-magenta">SP • 2006</span>
+                    <span class="badge-88 badge-green">1024×768</span>
+                    <span class="badge-88 badge-yellow">MODA CIRCULAR</span>
+                </div>
+            </div>
+        </div>
+    </aside>
 
     <section class="center-column">
+
+        <!-- CARROSSEL FUNCIONAL -->
+        <section class="box carousel-box" aria-label="Destaques dos brechós de São Paulo">
+            <h2>★ Destaques — Brechós SP</h2>
+
+            <div class="carousel" id="homeCarousel" tabindex="0">
+                <div class="carousel-viewport">
+                    <div class="carousel-track">
+
+                        <article class="carousel-slide">
+                            <a href="sofia.html" class="carousel-link">
+                                <img src="img/sofia.jpeg" alt="Interior do Brechó Butterfly no Portal do Morumbi">
+                                <div class="carousel-caption">
+                                    <span class="carousel-tag">Portal do Morumbi</span>
+                                    <h3>Brechó Butterfly: negócio familiar transforma roupas e aproxima histórias</h3>
+                                    <span class="carousel-cta">Ler história ▸</span>
+                                </div>
+                            </a>
+                        </article>
+
+                        <article class="carousel-slide">
+                            <a href="doto.html" class="carousel-link">
+                                <img src="img/brechos-tendencia1.jpg" alt="Acervo do Brechó Minha Avó Tinha">
+                                <div class="carousel-caption">
+                                    <span class="carousel-tag">34 anos de garimpo</span>
+                                    <h3>Brechó Minha Avó Tinha: do garimpo da calçada para o cinema</h3>
+                                    <span class="carousel-cta">Ler história ▸</span>
+                                </div>
+                            </a>
+                        </article>
+
+                        <article class="carousel-slide">
+                            <a href="sophie.html" class="carousel-link">
+                                <img src="img/sophie (3).jpeg" alt="Interior do Brechó Capricho à Toa">
+                                <div class="carousel-caption">
+                                    <span class="carousel-tag">Sumarezinho</span>
+                                    <h3>Capricho à Toa, o maior brechó do Brasil, nasceu de um bazar em casa</h3>
+                                    <span class="carousel-cta">Ler história ▸</span>
+                                </div>
+                            </a>
+                        </article>
+
+                        <article class="carousel-slide">
+                            <a href="giaraujo.html" class="carousel-link">
+                                <img src="img/Achadinhos-de-brecho-5-opcoes-incriveis-de-brecho-no-centro-de-Sao-Paulo-1200x900.jpg" alt="Peças vintage e grifes do Vó Judith">
+                                <div class="carousel-caption">
+                                    <span class="carousel-tag">Perdizes</span>
+                                    <h3>Vó Judith: mais de duas décadas entre peças vintage e grifes em SP</h3>
+                                    <span class="carousel-cta">Ler história ▸</span>
+                                </div>
+                            </a>
+                        </article>
+
+                        <article class="carousel-slide">
+                            <a href="duda.html" class="carousel-link">
+                                <img src="img/duda (3).jpeg" alt="Interior da Brechollé na Zona Norte">
+                                <div class="carousel-caption">
+                                    <span class="carousel-tag">Jardim São Paulo</span>
+                                    <h3>Por trás da beleza da Brechollé, o exame que decide o que chega à arara</h3>
+                                    <span class="carousel-cta">Ler história ▸</span>
+                                </div>
+                            </a>
+                        </article>
+
+                    </div>
+
+                    <button type="button" class="carousel-btn carousel-prev" aria-label="Slide anterior">◀</button>
+                    <button type="button" class="carousel-btn carousel-next" aria-label="Próximo slide">▶</button>
+                </div>
+
+                <div class="carousel-controls">
+                    <div class="carousel-dots" role="tablist" aria-label="Selecionar destaque"></div>
+                    <span class="carousel-counter" aria-live="polite">1 / 5</span>
+                </div>
+            </div>
+        </section>
 
         <article class="history box">
             <h2>★ A história dos brechós em São Paulo</h2>
@@ -103,6 +244,54 @@
             </a>
         </div>
 
+        <!-- Janela 2: Status estilo MSN Messenger / Orkut -->
+        <div class="box msn-box">
+            <h2>★ Perfil &amp; Status</h2>
+            <div class="msn-card">
+                <div class="msn-header">
+                    <div class="msn-avatar" aria-hidden="true">🧥</div>
+                    <div class="msn-user">
+                        <strong>brechos_sp@hotmail.com</strong>
+                        <span class="msn-status">● Online (Disponível)</span>
+                    </div>
+                </div>
+                <div class="msn-mood">
+                    <span>Humor: <b>🛍️ Caçando jaqueta vintage</b></span>
+                    <span>Ouvindo: <i>MPB &amp; Indie 2000s</i></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Janela 3: Enquete retrô (usa a classe .poll já existente no seu CSS) -->
+        <div class="box poll">
+            <h2>★ Enquete da Semana</h2>
+            <div class="poll-inner">
+                <p class="poll-question">Qual seu rolê favorito de garimpo em SP?</p>
+                <label><input type="radio" name="enquete-sp" checked> Centro &amp; República</label>
+                <label><input type="radio" name="enquete-sp"> Consolação &amp; Augusta</label>
+                <label><input type="radio" name="enquete-sp"> Pinheiros &amp; Madalena</label>
+                <label><input type="radio" name="enquete-sp"> Bazares de bairro</label>
+                <button type="button">Votar ★</button>
+            </div>
+        </div>
+
+        <!-- Janela 4: Bairros em alta (usa a classe .neighborhoods já existente) -->
+        <div class="box neighborhoods-box">
+            <h2>★ Bairros no Guia</h2>
+            <ul class="neighborhoods">
+                <li>Centro <b>24</b></li>
+                <li>Consolação <b>18</b></li>
+                <li>Bela Vista <b>12</b></li>
+                <li>Santa Cecília <b>09</b></li>
+                <li>Perdizes <b>07</b></li>
+            </ul>
+            <div class="webring-strip">
+                <span>« Anterior</span>
+                <strong>WEBRING SP</strong>
+                <span>Próximo »</span>
+            </div>
+        </div>
+
     </aside>
 
 </main>
@@ -127,6 +316,114 @@
 
     <small>Brechós SP — Moda, cultura e boas histórias. © 2006–2026. Todos os direitos reservados.</small>
 </footer>
+
+<script>
+(function () {
+    const carousel = document.getElementById('homeCarousel');
+    if (!carousel) return;
+
+    const track = carousel.querySelector('.carousel-track');
+    const slides = Array.from(carousel.querySelectorAll('.carousel-slide'));
+    const prevBtn = carousel.querySelector('.carousel-prev');
+    const nextBtn = carousel.querySelector('.carousel-next');
+    const dotsWrap = carousel.querySelector('.carousel-dots');
+    const counter = carousel.querySelector('.carousel-counter');
+
+    let current = 0;
+    let timer = null;
+    let touchStartX = 0;
+    const INTERVAL = 5000;
+
+    // Cria os indicadores (bolinhas) dinamicamente
+    const dots = slides.map((_, idx) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'carousel-dot';
+        dot.setAttribute('role', 'tab');
+        dot.setAttribute('aria-label', `Ir para o destaque ${idx + 1}`);
+        dot.addEventListener('click', () => {
+            goTo(idx);
+            restartAutoplay();
+        });
+        dotsWrap.appendChild(dot);
+        return dot;
+    });
+
+    function goTo(index) {
+        current = (index + slides.length) % slides.length;
+        track.style.transform = `translateX(-${current * 100}%)`;
+        dots.forEach((dot, i) => {
+            const active = i === current;
+            dot.classList.toggle('is-active', active);
+            dot.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        if (counter) {
+            counter.textContent = `${current + 1} / ${slides.length}`;
+        }
+    }
+
+    function startAutoplay() {
+        stopAutoplay();
+        timer = setInterval(() => goTo(current + 1), INTERVAL);
+    }
+
+    function stopAutoplay() {
+        if (timer) {
+            clearInterval(timer);
+            timer = null;
+        }
+    }
+
+    function restartAutoplay() {
+        stopAutoplay();
+        startAutoplay();
+    }
+
+    prevBtn.addEventListener('click', () => {
+        goTo(current - 1);
+        restartAutoplay();
+    });
+
+    nextBtn.addEventListener('click', () => {
+        goTo(current + 1);
+        restartAutoplay();
+    });
+
+    // Pausa quando o mouse ou foco está sobre o carrossel
+    carousel.addEventListener('mouseenter', stopAutoplay);
+    carousel.addEventListener('mouseleave', startAutoplay);
+    carousel.addEventListener('focusin', stopAutoplay);
+    carousel.addEventListener('focusout', startAutoplay);
+
+    // Navegação por teclado (setas esquerda/direita)
+    carousel.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowLeft') {
+            goTo(current - 1);
+            restartAutoplay();
+        } else if (e.key === 'ArrowRight') {
+            goTo(current + 1);
+            restartAutoplay();
+        }
+    });
+
+    // Suporte a deslizar (touch) no celular
+    track.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+        stopAutoplay();
+    }, { passive: true });
+
+    track.addEventListener('touchend', (e) => {
+        const diff = touchStartX - e.changedTouches[0].screenX;
+        if (Math.abs(diff) > 40) {
+            goTo(diff > 0 ? current + 1 : current - 1);
+        }
+        startAutoplay();
+    }, { passive: true });
+
+    goTo(0);
+    startAutoplay();
+})();
+</script>
 
 </body>
 </html>
