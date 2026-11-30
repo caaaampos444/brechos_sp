@@ -15,7 +15,7 @@
 </div>
 
 <header class="header">
-    <img src="img/brechos_de_sp.gif" alt="Brechós SP">
+    <img src="img/hdria.gif" alt="Brechós SP">
 </header>
 
 <nav class="main-nav">
@@ -26,7 +26,7 @@
 
 <div class="announcement">
     ★ &nbsp; GUIA DE BRECHÓS &nbsp; | &nbsp;
-    ESPECIAL: CENTRO DE SP &nbsp; ★
+    ESPECIAL: MAIS ANTIGOS DE SP &nbsp; ★
 </div>
 
 <main class="map-layout">
@@ -259,7 +259,7 @@ function mostrarPainel(b) {
             ${b.lat === null ? `<p class="map-info-note">Não foi possível marcar este endereço no mapa; use o link do Google Maps.</p>` : ""}
             ${b.descricao ? `<hr><p class="map-info-description">${b.descricao}</p>` : ""}
             ${b.historia ? `<a class="map-info-button" href="${b.historia}">Ver história do brechó »</a>` : ""}
-            <a class="map-info-button" href="${linkMaps(b, "rota")}" target="_blank" rel="noopener">Como chegar (Google Maps) ▸</a>
+
         </div>`;
 }
 
@@ -285,7 +285,7 @@ function criarPin(b) {
     const t = comHistoria ? 40 : 34;
     const icone = L.divIcon({
         className: "pin-wrap",
-        html: comHistoria ? '<div class="map-pin tem-historia">★</div>' : '<div class="map-pin">📍</div>',
+        html: comHistoria ? '<div class="map-pin tem-historia"><img src="img/icon.png" alt=""></div>' : '<div class="map-pin">📍</div>',
         iconSize: [t, t],
         iconAnchor: [t / 2, t / 2]
     });

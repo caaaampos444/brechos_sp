@@ -199,6 +199,25 @@ button:not(.map-pin) {
     box-shadow: var(--raised);
 }
 
+/* Estrela do site dentro do pin de brechó com história */
+.page-mapa-interativo .map-pin.tem-historia {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-mapa-interativo .map-pin.tem-historia img {
+    display: block;
+    width: 22px;
+    height: 22px;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    object-fit: contain;
+    filter: brightness(0) invert(1); /* estrela branca; apague esta linha para manter o azul */
+}
+
 .main-nav a:hover,
 button:not(.map-pin):hover {
     background: var(--face-light);
@@ -894,8 +913,15 @@ footer small {
     max-width: 1180px;
     margin: 0 auto 24px;
     display: grid;
-    grid-template-columns: 165px minmax(0, 1fr) 165px;
+    grid-template-columns: minmax(0, 1fr);
     gap: 10px;
+}
+
+/* As colunas laterais ficam vazias nas páginas de história: escondidas para
+   a caixa de leitura ocupar toda a largura (a mesma do topo, menu e rodapé) */
+.story-detail-layout .left-column,
+.story-detail-layout .right-column {
+    display: none;
 }
 
 .ig-embed-wrapper {
@@ -1376,7 +1402,7 @@ footer small {
     width: 40px;
     height: 40px;
     border-width: 3px;
-    background: var(--magenta);
+    background: #3B86B2;
     font-size: 20px;
     line-height: 34px;
     box-shadow: 0 2px 6px rgba(60, 20, 50, .55);
@@ -1384,7 +1410,7 @@ footer small {
 
 .page-mapa-interativo .leaflet-marker-icon:hover .map-pin.tem-historia,
 .page-mapa-interativo .map-pin.tem-historia.selected {
-    background: var(--magenta-dark);
+    background: #2D6382;
 }
 
 .page-mapa-interativo .map-pin.tem-historia.selected {
